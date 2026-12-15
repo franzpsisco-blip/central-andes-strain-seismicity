@@ -1,0 +1,116 @@
+{
+  "source_archives_sha256": {
+    "ANDES_DATOS_ORIGINALES_ASTRA.zip": "d974e151e2a35ce0273cee3b6830790db687f9be449f5c1d30d3d10c662d7ed0",
+    "Andes_Publication_Interior_Results.zip": "212823f4c411741cfc50948f550cbf012c70ea6d7f8472802b32a5ae68f285cd",
+    "Andes_Astra_Research_Codes.zip": "2e5ef3fc2062dc1bb34629c4c8afdfbd9310e03f9028986ce31843f731bc6ac6"
+  },
+  "inputs": [
+    {
+      "file": "native_geodetic.csv.gz",
+      "original_path": "Andes_Publication_Interior_Results/01_audit/native_geodetic.csv.gz",
+      "sha256": "dae0185b1f00f70f99ee16ab1f7222206bf52d064f35e82aa40fb906da58e9fd",
+      "bytes": 18687190
+    },
+    {
+      "file": "native_events.csv.gz",
+      "original_path": "Andes_Publication_Interior_Results/01_audit/native_events.csv.gz",
+      "sha256": "974557d182279858f9a5a1d8bb179910dcb3a1e855fd956b9354538330284a81",
+      "bytes": 7820843
+    },
+    {
+      "file": "GNSS_ALL_STATIONS_V46_V12_POINTWISE.csv",
+      "original_path": "project/82_ANDESSTRAINNET_V15_ASC_EXPANDIDO_FAULTNET_CACHE_PUBLICABLE/06_GNSS_QC/GNSS_ALL_STATIONS_V46_V12_POINTWISE.csv",
+      "sha256": "8556fde8015cf3dc6d7694793d4c0994a14b53dae89e1094672318f5d18bf31d",
+      "bytes": 15930
+    },
+    {
+      "file": "gem_active_faults.gpkg",
+      "original_path": "project/67_STRAINNET_AI_V01_FAULTS_SEISMIC_GNSS/PUBLIC_DATA/FAULTS/GEM_Global/gem-global-active-faults-master/geopackage/gem_active_faults.gpkg",
+      "sha256": "c6e9696c743d5f08ccf387c020557f8e95e01cd9e399cf153742ae67672b6777",
+      "bytes": 7077888
+    },
+    {
+      "file": "VE_V15_ENU_mm_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/VE_V15_ENU_mm_per_year.tif",
+      "sha256": "0b685f604ce29f10ae5e982041e467e0c9949543d79ac581ab4c3a870e125d10",
+      "bytes": 339984
+    },
+    {
+      "file": "VN_V15_ENU_mm_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/VN_V15_ENU_mm_per_year.tif",
+      "sha256": "4f63020d1e919fc939e046e6a46589b584a4826171be46b241c87c8f677faada",
+      "bytes": 277818
+    },
+    {
+      "file": "V15_STRAIN_EXX_5KM_nstrain_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/V15_STRAIN_EXX_5KM_nstrain_per_year.tif",
+      "sha256": "029f363b180eb220d29b8425f16aad62f5b8c2f0b3ec4eee77e7be42fb422681",
+      "bytes": 389216
+    },
+    {
+      "file": "V15_STRAIN_EYY_5KM_nstrain_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/V15_STRAIN_EYY_5KM_nstrain_per_year.tif",
+      "sha256": "5b33f4b53aae26eca17597c5bcd9660fd5bfe940f36488c240e0ec880c4f1a4a",
+      "bytes": 370990
+    },
+    {
+      "file": "V15_STRAIN_EXY_5KM_nstrain_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/V15_STRAIN_EXY_5KM_nstrain_per_year.tif",
+      "sha256": "ba61d2aef42925d1e6cd6fbb2a7def01552460d8089dec10e369d95375a0c3d5",
+      "bytes": 386688
+    },
+    {
+      "file": "V15_STRAIN_EXX_10KM_nstrain_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/V15_STRAIN_EXX_10KM_nstrain_per_year.tif",
+      "sha256": "07f1aa74598d698f1f2748e580cc50ac2f15a77aa4d32eb9c681dd73939d66ff",
+      "bytes": 370542
+    },
+    {
+      "file": "V15_STRAIN_EYY_10KM_nstrain_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/V15_STRAIN_EYY_10KM_nstrain_per_year.tif",
+      "sha256": "dac5f008850ff2844652c2bd1e29774cab809c3578e7a8743da63b16bf4c1b15",
+      "bytes": 342080
+    },
+    {
+      "file": "V15_STRAIN_EXY_10KM_nstrain_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/V15_STRAIN_EXY_10KM_nstrain_per_year.tif",
+      "sha256": "18b782deca9e94e880caa7bfa5efb91f2a9dc878916024b72f30cf92e666772e",
+      "bytes": 365612
+    },
+    {
+      "file": "V15_STRAIN_EXX_20KM_nstrain_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/V15_STRAIN_EXX_20KM_nstrain_per_year.tif",
+      "sha256": "f971188884bc6c091e06bbc93052cf7bcea6dd074ff286b37369141de5e4ae03",
+      "bytes": 338844
+    },
+    {
+      "file": "V15_STRAIN_EYY_20KM_nstrain_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/V15_STRAIN_EYY_20KM_nstrain_per_year.tif",
+      "sha256": "4cc78a202d1a98cac7ea51e711d45cc873c7726c5fbada5a33c402e7e566d18d",
+      "bytes": 313428
+    },
+    {
+      "file": "V15_STRAIN_EXY_20KM_nstrain_per_year.tif",
+      "original_path": "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/01_GEOTIFF_FINAL/V15_STRAIN_EXY_20KM_nstrain_per_year.tif",
+      "sha256": "b4e0c02a4b8b638a64b0447be4d457f6a084b93c7c034be8a23ccda419d82f19",
+      "bytes": 339258
+    }
+  ],
+  "note": "Native tables from the recovered Andes_Publication_Interior_Results archive; rasters, GNSS points and GEM faults from the recovered Stage 2 archive. Do not redistribute licensed catalogue data without checking permissions.",
+  "context_additions": {
+    "archive": "ANDES_STAGE2_INPUTS_COMPLETE(2).zip",
+    "archive_sha256": "d974e151e2a35ce0273cee3b6830790db687f9be449f5c1d30d3d10c662d7ed0",
+    "catalogue_context.csv.gz": {
+      "members": [
+        "project/102_ANDESSTRAINNET_PRODUCTOS_FINALES_2018_2025/04_CATALOGO_MAESTRO/MASTER_CON_PROCEDENCIA_SIN_DEDUP_2018_2025.csv.gz",
+        "project/139_FIG08_R36_OSC/Fig08_R36_OSC_All_Events_2018_2022.csv"
+      ],
+      "transformation": "Selected coordinates, depth and year, source retained; no deduplication."
+    },
+    "context_rasters": [
+      "project/73_ANDESDEFORM_V06_PUBLIC_INPUTS/SLAB2_SAM/sam_slab2_dep_02.23.18.grd",
+      "project/73_ANDESDEFORM_V06_PUBLIC_INPUTS/SLAB2_SAM/sam_slab2_unc_02.23.18.grd",
+      "project/82_ANDESSTRAINNET_V15_ASC_EXPANDIDO_FAULTNET_CACHE_PUBLICABLE/15_V16_FULL_RECTANGLE_GRAVITY_ARCHIVE/00_DEM_RECTANGLE/DEM_FULL_RECTANGLE_UNMASKED_GEOREFERENCED.tif"
+    ]
+  }
+}

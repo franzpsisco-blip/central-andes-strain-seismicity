@@ -1,0 +1,85 @@
+{
+  "method": "masked local affine velocity gradient",
+  "scales_km": [
+    5.0,
+    10.0,
+    20.0
+  ],
+  "per_scale": {
+    "5.0": {
+      "method": "local_masked_gaussian_weighted_affine_WLS_v03",
+      "sigma_km": 5.0,
+      "sigma_pixels": [
+        2.2495770795090526,
+        2.407364938069714
+      ],
+      "input_pixels": 142486,
+      "estimable_pixels": 142486,
+      "protected_pixels": 142486,
+      "preserved_fraction": 1.0,
+      "unestimable_strain_pixels": 0,
+      "quality_pixels": {
+        "LOW": 10,
+        "MEDIUM": 3071,
+        "HIGH": 139405
+      },
+      "fault_proximity_caution_pixels": 11697,
+      "mask_boundary_caution_pixels": 11353,
+      "units": "nstrain/year for strain components; nrad/year for vorticity",
+      "confidence_note": "Class is local support/geometry QC, not calibrated uncertainty",
+      "data_policy": "Never alter velocity pixels; no extrapolation outside V56; do not interpret a gap-filled gradient as observed",
+      "scientific_caveat": "Local WLS mixes sides of mapped active faults unless a validated discontinuity is explicitly modelled; near-fault flag supplied."
+    },
+    "10.0": {
+      "method": "local_masked_gaussian_weighted_affine_WLS_v03",
+      "sigma_km": 10.0,
+      "sigma_pixels": [
+        4.499154159018105,
+        4.814729876139428
+      ],
+      "input_pixels": 142486,
+      "estimable_pixels": 142486,
+      "protected_pixels": 142486,
+      "preserved_fraction": 1.0,
+      "unestimable_strain_pixels": 0,
+      "quality_pixels": {
+        "LOW": 25,
+        "MEDIUM": 5856,
+        "HIGH": 136605
+      },
+      "fault_proximity_caution_pixels": 19098,
+      "mask_boundary_caution_pixels": 23247,
+      "units": "nstrain/year for strain components; nrad/year for vorticity",
+      "confidence_note": "Class is local support/geometry QC, not calibrated uncertainty",
+      "data_policy": "Never alter velocity pixels; no extrapolation outside V56; do not interpret a gap-filled gradient as observed",
+      "scientific_caveat": "Local WLS mixes sides of mapped active faults unless a validated discontinuity is explicitly modelled; near-fault flag supplied."
+    },
+    "20.0": {
+      "method": "local_masked_gaussian_weighted_affine_WLS_v03",
+      "sigma_km": 20.0,
+      "sigma_pixels": [
+        8.99830831803621,
+        9.629459752278857
+      ],
+      "input_pixels": 142486,
+      "estimable_pixels": 142486,
+      "protected_pixels": 142486,
+      "preserved_fraction": 1.0,
+      "unestimable_strain_pixels": 0,
+      "quality_pixels": {
+        "LOW": 22,
+        "MEDIUM": 10902,
+        "HIGH": 131562
+      },
+      "fault_proximity_caution_pixels": 32434,
+      "mask_boundary_caution_pixels": 45626,
+      "units": "nstrain/year for strain components; nrad/year for vorticity",
+      "confidence_note": "Class is local support/geometry QC, not calibrated uncertainty",
+      "data_policy": "Never alter velocity pixels; no extrapolation outside V56; do not interpret a gap-filled gradient as observed",
+      "scientific_caveat": "Local WLS mixes sides of mapped active faults unless a validated discontinuity is explicitly modelled; near-fault flag supplied."
+    }
+  },
+  "scale_MAD_mean_nstrain_year": 16.890024185180664,
+  "warning": "Variation among smoothing scales is not posterior uncertainty and not independent resolution",
+  "source": "ENU V46 intact + gated new estimates ONLY if LOS reference passes QC"
+}

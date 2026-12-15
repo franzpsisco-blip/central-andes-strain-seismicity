@@ -1,0 +1,13 @@
+source,class,records
+ATACAMA_TEMP,interface,505
+ATACAMA_TEMP,intraslab,25249
+ATACAMA_TEMP,upper_plate,1429
+CHILE_ESSD_2026,interface,325
+CHILE_ESSD_2026,intraslab,58438
+CHILE_ESSD_2026,unclassified,503
+CHILE_ESSD_2026,upper_plate,764
+OSC,unclassified,1102
+PERU_GJI_2026,interface,97
+PERU_GJI_2026,intraslab,40405
+PERU_GJI_2026,upper_plate,12897
+USGS_2018_2025,unclassified,1134

@@ -1,0 +1,62 @@
+[
+  {
+    "notebook": "01_GNSS_InSAR_agreement.ipynb",
+    "executed_code_cells": 4,
+    "status": "PASS",
+    "execution_origin": "rerun for horizontal atlas"
+  },
+  {
+    "notebook": "02_Velocities_and_tensor.ipynb",
+    "executed_code_cells": 3,
+    "status": "PASS",
+    "execution_origin": "retained executed notebook from previous release"
+  },
+  {
+    "notebook": "03_Multiscale_strain.ipynb",
+    "executed_code_cells": 5,
+    "status": "PASS",
+    "execution_origin": "retained executed notebook from previous release"
+  },
+  {
+    "notebook": "04_Strain_and_seismicity.ipynb",
+    "executed_code_cells": 7,
+    "status": "PASS",
+    "execution_origin": "retained executed notebook from previous release"
+  },
+  {
+    "notebook": "05_Transect_correspondence.ipynb",
+    "executed_code_cells": 3,
+    "status": "PASS",
+    "execution_origin": "retained executed notebook from previous release"
+  },
+  {
+    "notebook": "06_Robustness_and_faults.ipynb",
+    "executed_code_cells": 3,
+    "status": "PASS",
+    "execution_origin": "retained executed notebook from previous release"
+  },
+  {
+    "notebook": "07_Spatial_model_validation.ipynb",
+    "executed_code_cells": 2,
+    "status": "PASS",
+    "execution_origin": "retained executed notebook from previous release"
+  },
+  {
+    "notebook": "08_Tensor_decomposition.ipynb",
+    "executed_code_cells": 2,
+    "status": "PASS",
+    "execution_origin": "rerun for horizontal atlas"
+  },
+  {
+    "notebook": "09_Seismic_catalogue_coverage.ipynb",
+    "executed_code_cells": 2,
+    "status": "PASS",
+    "execution_origin": "rerun for horizontal atlas"
+  },
+  {
+    "notebook": "10_Transect_atlas.ipynb",
+    "executed_code_cells": 2,
+    "status": "PASS",
+    "execution_origin": "rerun for horizontal atlas"
+  }
+]

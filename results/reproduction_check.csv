@@ -1,0 +1,14 @@
+table,rows,status,rtol,atol
+fault_axis_geometry.csv,18,MATCH,1e-07,1e-07
+fault_proximity.csv,27,MATCH,1e-07,1e-07
+geodetic_fault_contrasts.csv,18,MATCH,1e-07,1e-07
+gnss_signed_metrics.csv,24,MATCH,1e-07,1e-07
+gnss_verified_points.csv,54,MATCH,1e-07,1e-07
+logistic_coefficients.csv,174,MATCH,1e-07,1e-07
+magnitude_thresholds.csv,3,MATCH,1e-07,1e-07
+paired_scale_contrasts.csv,18,MATCH,1e-07,1e-07
+rank_robustness.csv,648,MATCH,1e-07,1e-07
+spatial_cv.csv,224,MATCH,1e-07,1e-07
+spatial_cv_summary.csv,48,MATCH,1e-07,1e-07
+velocity_error_scenario_summary.csv,18,MATCH,1e-07,1e-07
+velocity_error_scenarios.csv,360,MATCH,1e-07,1e-07

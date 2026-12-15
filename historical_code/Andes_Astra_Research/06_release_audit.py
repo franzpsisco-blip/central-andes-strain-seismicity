@@ -1,0 +1,21 @@
+"""Final consistency checks and compact source data tables. No significance hunting."""
+import argparse, json, hashlib, importlib.util
+from pathlib import Path
+import numpy as np,pandas as pd
+
+def main():
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--out',type=Path,required=True);a=p.parse_args();root=a.out;reg=root/'04_systematic_regional';audit=root/'01_audit';o=root/'05_release';o.mkdir(parents=True,exist_ok=True)
+ d=pd.read_csv(reg/'systematic_distribution_metrics.csv');s=pd.read_csv(reg/'systematic_sections.csv');c=pd.read_csv(reg/'systematic_candidate_screen.csv');profiles=pd.read_csv(reg/'systematic_profiles.csv');area=pd.read_csv(reg/'sector_tectonic_rank.csv');g=pd.read_csv(audit/'native_geodetic.csv.gz',usecols=['pixel']);e=pd.read_csv(audit/'native_events.csv.gz',usecols=['source','pixel']);checks=[]
+ def check(name,value):checks.append({'check':name,'passed':bool(value)});assert value,name
+ check('Native geodetic pixels unique',g.pixel.is_unique);check('All events native',e.pixel.isin(g.pixel).all());check('One corridor per source and fixed sector',not s.duplicated(['source','sector']).any());check('Every selected candidate early-support eligible',c.loc[c.selected,'eligible'].all());check('All metric rows identify selected corridors',d.id.isin(s.id).all());v=d.dropna(subset=['offset','overlap','w1_km','gain_km']);check('Overlap in [0,1]',v.overlap.between(-1e-9,1+1e-9).all());check('Nonnegative Wasserstein distances',(v[['w1_km','area_w1_km']]>=-1e-9).all().all());check('Gain arithmetic',np.allclose(v.gain_km,v.area_w1_km-v.w1_km));check('Offset arithmetic',np.allclose(v.offset,v.median_seis-v.median_geo));check('Sufficient common bins',d.valid_bins.ge(24).all());check('Missing offsets are not zero-filled',d.loc[d.weighted_count.lt(10),'offset'].isna().all());check('Sector rank within [-50,50]',area.departure_pp.dropna().between(-50-1e-9,50+1e-9).all());check('All classes of OSC/USGS remain unclassified',area.loc[area.source.isin(['OSC','USGS_2018_2025']),'classification'].eq('unclassified').all())
+ for field in ['strain_mass','seismic_mass','area_mass']:
+  sums=profiles.groupby('id')[field].sum(min_count=1).dropna();check('Normalized '+field,np.allclose(sums,1))
+ main=d.query("half_km==25 and scale==10 and rule=='absolute' and weight=='record'").copy();rows=[]
+ for r in s.itertuples():
+  q=main[(main.id==r.id)&main.period.eq('late')];b=q[q.policy.eq('all')].iloc[0];early=main[(main.id==r.id)&main.period.eq('early')&main.policy.eq('all')].iloc[0];ss=d[(d.id==r.id)&d.period.eq('late')&d.policy.eq('all')].offset.dropna();allq=d[(d.id==r.id)&d.period.eq('late')].offset.dropna();rec=dict(id=r.id,source=r.source,lat=r.lat,lon=r.lon,az=r.az,early_offset=early.offset,late_offset=b.offset,late_records=b.records,late_overlap=b.overlap,late_w1_km=b.w1_km,late_area_w1_km=b.area_w1_km,late_gain_km=b.gain_km,conditional_quarter_low=b.quarter_low,conditional_quarter_high=b.quarter_high,all_record_sens_n=len(ss),all_record_sens_sign_agreement=float((np.sign(ss)==np.sign(b.offset)).mean()) if len(ss) and np.isfinite(b.offset) else np.nan,all_policy_sens_n=len(allq),all_policy_sign_agreement=float((np.sign(allq)==np.sign(b.offset)).mean()) if len(allq) and np.isfinite(b.offset) else np.nan)
+  for policy in ('ML_ge_2.5','ML_ge_turnover','strict_location'):
+   f=q[q.policy.eq(policy)];rec[policy+'_n']=int(f.iloc[0].records) if len(f) else 0;rec[policy+'_offset']=float(f.iloc[0].offset) if len(f) else np.nan
+  rows.append(rec)
+ pd.DataFrame(rows).to_csv(o/'publication_regional_summary.csv',index=False);pd.DataFrame(checks).to_csv(o/'release_checks.csv',index=False)
+ (o/'release_summary.json').write_text(json.dumps({'native_pixels':len(g),'native_records':len(e),'candidate_catalogue_rows':len(c),'eligible_candidates':int(c.eligible.sum()),'selected_catalogue_corridors':len(s),'unique_geometric_corridors':len(s.drop_duplicates(['lon','lat','az'])),'fixed_latitude_sectors':len(pd.read_csv(reg/'full_geodetic_sector_summary.csv')),'configuration_rows':len(d),'evaluable_configuration_rows':len(v),'checks_passed':len(checks),'mechanical_attribution':'not tested','catalogue_detection':'not modeled','independent_GNSS_uncertainty':'not supplied'},indent=2));print('RELEASE CHECKS PASSED:',len(checks),flush=True)
+if __name__=='__main__':main()

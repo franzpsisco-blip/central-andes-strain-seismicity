@@ -1,0 +1,12 @@
+{
+  "native_cells": 107320,
+  "records_from_three_catalogues": 140612,
+  "fault_lines": 202,
+  "gnss_rows": 54,
+  "gnss_sites": 54,
+  "gnss_split_note": "Original labels only; no independent inversion rerun",
+  "bootstrap": "25 km LAEA block resampling; descriptive spatial sensitivity; no formal causal inference",
+  "cv": "50/100 km latitude-band GroupKFold, 25 km buffer, conditional catalogue footprint; no event-rate model",
+  "magnitude": "Maximum curvature + 0.2 and stricter ML thresholds; not certified completeness",
+  "uncertainty": "No original LOS/look vectors or covariance matrices in input; cannot rerun independent GNSS inversion or propagate calibrated velocity uncertainty."
+}

@@ -1,0 +1,20 @@
+sector,lat,lon,source,az,strike_coherence,eligible,reason,valid_bins,west_bins,east_bins,early_records,early_pixels,early_bins,late_records,selected,id,domain,bilateral,selection
+15.0,-15.5,-72.5,PERU_GJI_2026,-24.167892688182697,0.9312633660351164,True,eligible,31.0,6.0,6.0,144.0,56.0,14.0,499.0,True,P01,Existing Slab2-oriented,,
+17.0,-17.5,-70.5,PERU_GJI_2026,-48.74495289281016,0.9913198152464014,True,eligible,30.0,5.0,6.0,330.0,156.0,27.0,366.0,True,P02,Existing Slab2-oriented,,
+18.0,-18.5,-69.5,CHILE_ESSD_2026,-27.198702776375058,0.9986637538737316,True,eligible,31.0,6.0,6.0,30.0,26.0,11.0,10.0,True,P03,Existing Slab2-oriented,,
+18.0,-18.5,-69.5,PERU_GJI_2026,-27.198702776375058,0.9986637538737316,True,eligible,31.0,6.0,6.0,112.0,76.0,18.0,142.0,True,P04,Existing Slab2-oriented,,
+19.0,-19.5,-69.5,PERU_GJI_2026,-18.97257398047673,0.997711082651396,True,eligible,30.0,5.0,6.0,381.0,217.0,28.0,463.0,True,P05,Existing Slab2-oriented,,
+20.0,-20.5,-69.0,PERU_GJI_2026,-11.530363986701518,0.9974128628943418,True,eligible,31.0,6.0,6.0,44.0,38.0,12.0,66.0,True,P06,Existing Slab2-oriented,,
+22.0,-22.5,-69.5,CHILE_ESSD_2026,-1.400287539181185,0.9990976762557338,True,eligible,31.0,6.0,6.0,124.0,49.0,14.0,32.0,True,P07,Existing Slab2-oriented,,
+23.0,-23.5,-69.5,CHILE_ESSD_2026,3.837239472730972,0.9990133851968872,True,eligible,31.0,6.0,6.0,31.0,18.0,10.0,63.0,True,P08,Existing Slab2-oriented,,
+24.0,-24.5,-69.5,ATACAMA_TEMP,9.928884451588022,0.9994577792527432,True,eligible,31.0,6.0,6.0,32.0,29.0,15.0,37.0,True,P09,Existing Slab2-oriented,,
+25.0,-25.5,-69.5,ATACAMA_TEMP,11.934906660143652,0.9991435609153853,True,eligible,31.0,6.0,6.0,97.0,53.0,19.0,535.0,True,P10,Existing Slab2-oriented,,
+,-18.5,-67.5,,0.0,,,,31.0,,,,,,,,P11,Fixed interior E-W,True,Fixed meridian; geodetic support only
+,-19.5,-67.5,,0.0,,,,31.0,,,,,,,,P12,Fixed interior E-W,True,Fixed meridian; geodetic support only
+,-20.5,-67.5,,0.0,,,,31.0,,,,,,,,P13,Fixed interior E-W,True,Fixed meridian; geodetic support only
+,-21.5,-67.5,,0.0,,,,31.0,,,,,,,,P14,Fixed interior E-W,True,Fixed meridian; geodetic support only
+,-22.5,-67.5,,0.0,,,,31.0,,,,,,,,P15,Fixed interior E-W,True,Fixed meridian; geodetic support only
+,-23.5,-67.5,,0.0,,,,31.0,,,,,,,,P16,Fixed interior E-W,True,Fixed meridian; geodetic support only
+,-24.5,-67.5,,0.0,,,,31.0,,,,,,,,P17,Fixed interior E-W,True,Fixed meridian; geodetic support only
+,-25.5,-67.5,,0.0,,,,31.0,,,,,,,,P18,Fixed interior E-W,True,Fixed meridian; geodetic support only
+,-26.5,-67.5,,0.0,,,,16.0,,,,,,,,P19,Fixed interior E-W,False,Fixed meridian; geodetic support only
